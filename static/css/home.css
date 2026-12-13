@@ -4,7 +4,7 @@
 }
 
 html {
-  font-size: 1.4vw;
+  font-size: min(1.4vw, 18px);
   -webkit-text-size-adjust: none;
 }
 
@@ -18,8 +18,17 @@ body {
 }
 
 main {
-  columns: 2;
-  column-gap: 3em;
+  --columns: 2;
+  --column-gap: 3em;
+  --column-width: 50ch;
+  columns: var(--columns);
+  column-gap: var(--column-gap);
+  max-width: calc(var(--columns) * var(--column-width) + var(--column-gap));
+  margin: 0 auto;
+}
+article,
+nav {
+  max-width: var(--column-width);
 }
 
 * {
@@ -51,15 +60,13 @@ img {
 }
 
 
-article,
-nav {
-  max-width: 70ch;
-}
-
 nav {
   break-inside: avoid;
 }
 nav li {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
   line-height: 1.5;
 }
 nav i {
@@ -93,13 +100,20 @@ nav i {
 
 @media screen and (max-width: 1280px) {
   html {
-    font-size: 3.75vw;
+    font-size: min(3.75vw, 20px);
   }
   body {
     padding: 1em 1em 2em 1em;
   }
   main {
-    columns: 1;
+    --columns: 1;
+    --column-width: 60ch;
+    --column-gap: 0;
+    max-width: var(--column-width);
+  }
+  article,
+  nav {
+    margin: 0 auto;
   }
   nav li {
     line-height: 1.75;

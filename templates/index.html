@@ -24,8 +24,8 @@
     {% for post in posts %}
       {% if not post.buried %}
       <li>
-        <i>{{ post.date | string | truncate(7, False, '') }}</i>
         <a href="./blog/{{ post.slug }}">{{ post.title }}</a>
+        <i>{{ post.date | string | truncate(7, False, '') }}</i>
       </li>
       {% endif %}
     {% endfor %}
