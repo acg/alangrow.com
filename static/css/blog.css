@@ -4,7 +4,7 @@
 }
 
 html {
-  font-size: 1.20vw;
+  font-size: max(min(1.4vw, 20px), 16px);
   -webkit-text-size-adjust: none;
 }
 
@@ -338,7 +338,7 @@ body, time, address, h1, h2, h3, h4, h5, a:not(.toclink), .highlight span {
 
 @media screen and (max-width: 899px) {
   html {
-    font-size: 3.75vw;
+    font-size: min(3.75vw, 20px);
   }
   body {
     max-width: 65ch;
