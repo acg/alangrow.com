@@ -36,12 +36,11 @@ nav {
 }
 
 h2 {
-  font-family: 'Crete Round';
-  font-size: 250%;
-  font-weight: 400;
+  font-family: 'Fraunces';
+  font-size: 240%;
+  font-weight: 700;
   line-height: 1.1;
   margin-bottom: 0.5em;
-  letter-spacing: -0.035em;
 }
 h2 .toclink {
   position: relative;

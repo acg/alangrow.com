@@ -25,20 +25,20 @@
 }
 /* Display typeface for headings. */
 @font-face {
-  font-family: 'Crete Round';
+  font-family: 'Fraunces';
   font-style: normal;
-  font-weight: 400;
+  font-weight: 700;
   src:
-    url('../fonts/CreteRound-Regular.woff') format(woff),
-    url('../fonts/CreteRound-Regular.ttf') format(truetype);
+    url('../fonts/Fraunces72pt-Bold.woff2') format(woff2),
+    url('../fonts/Fraunces72pt-Bold.otf') format(opentype);
 }
 @font-face {
-  font-family: 'Crete Round';
-  font-style: italic;
-  font-weight: 400;
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
   src:
-    url('../fonts/CreteRound-Italic.woff') format(woff),
-    url('../fonts/CreteRound-Italic.ttf') format(truetype);
+    url('../fonts/Fraunces9ptSoft-SemiBold.woff2') format(woff2),
+    url('../fonts/Fraunces9ptSoft-SemiBold.otf') format(opentype);
 }
 /* Monospace typeface for code. */
 @font-face {
