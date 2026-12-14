@@ -64,9 +64,9 @@ h2 .toclink::before,
 h3 .toclink::before,
 h4 .toclink::before,
 h5 .toclink::before {
-  content: '¶';
+  content: '#';
   position: absolute;
-  top: 0;
+  top: 0.125em;
   left: -1.5em;
   width: 2em;
   padding: 0 0.5em 0.5em 0.5em;
@@ -83,7 +83,7 @@ h2:target .toclink::before,
 h3:target .toclink::before,
 h4:target .toclink::before,
 h5:target .toclink::before {
-  opacity: 1.0;
+  opacity: 0.75;
 }
 
 
