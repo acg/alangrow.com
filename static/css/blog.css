@@ -29,21 +29,20 @@ body {
 /* Headings */
 
 h1, h2, h3, h4, h5 {
-  font-family: 'Crete Round';
-  font-weight: 400;
+  font-family: 'Fraunces';
+  font-weight: 800;
   font-style: normal;
   line-height: 1.1;
   text-wrap: pretty;
-  letter-spacing: -0.025em;
-  margin: 0.75em 0 0.25em 0;
+  margin: 1em 0 0.25em 0;
 }
 h2, h3, h4, h5 {
-  letter-spacing: -0.035em;
-  font-style: italic;
+  font-weight: 600;
+  letter-spacing: -0.025em;
 }
-h1 { font-size: 300%; }
-h2 { font-size: 200%; }
-h3 { font-size: 150%; }
+h1 { font-size: 250%; }
+h2 { font-size: 180%; }
+h3 { font-size: 140%; }
 h4 { font-size: 125%; }
 h5 { font-size: 115%; }
 
