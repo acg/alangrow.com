@@ -343,6 +343,11 @@ body, time, address, h1, h2, h3, h4, h5, a:not(.toclink), .highlight span {
     max-width: 65ch;
     --gutter: 1.25rem;
   }
+  h1 {
+    text-wrap: balance;
+    line-height: 1.05;
+    padding-bottom: 0.25em;
+  }
   h2 { font-size: 160%; }
   h3 { font-size: 140%; }
   h4 { font-size: 125%; }
